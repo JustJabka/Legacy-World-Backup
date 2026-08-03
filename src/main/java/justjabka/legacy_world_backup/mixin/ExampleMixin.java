@@ -1,4 +1,4 @@
-package net.glasslauncher.example.mixin;
+package justjabka.legacy_world_backup.mixin;
 
 import net.minecraft.client.MinecraftApplet;
 import org.spongepowered.asm.mixin.Mixin;
