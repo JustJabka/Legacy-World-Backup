@@ -1,1 +1,4 @@
 # @ is a shorthand for the current mod id, which is legacy_world_backup. E.g: tile.@.redclay.name
+title.@.backup=Backup
+progress.@.creating=Creating a backup of world "%s"...
+progress.@.subtext=This may take a while :)

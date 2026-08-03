@@ -4,12 +4,13 @@
   "version": "${version}",
 
   "name": "Legacy World Backup",
-  "description": "",
+  "description": "Adds a \"Backup\" button to the Edit World screen",
   "authors": [
     "JustJabka"
   ],
   "contact": {
-    "sources": "https://github.com/JustJabka/Legacy-World-Backup"
+    "sources": "https://github.com/JustJabka/Legacy-World-Backup",
+    "issues": "https://github.com/JustJabka/Legacy-World-Backup/issues"
   },
 
   "license": "MIT",
@@ -21,12 +22,12 @@
       "justjabka.legacy_world_backup.LegacyWorldBackup"
     ],
     "stationapi:event_bus_client": [
+      "justjabka.legacy_world_backup.gui.screen.EditWorldScreen"
     ],
     "stationapi:event_bus_server": [
     ]
   },
   "mixins": [
-    "legacy_world_backup.mixins.json"
   ],
 
   "depends": {
